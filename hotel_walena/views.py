@@ -1161,7 +1161,8 @@ def editar_habitacion(request, habitacion_id):
         if request.POST.get('estado'):
             habitacion.estado = request.POST.get('estado')
 
-        
+        if 'descripcion' in request.POST:
+            habitacion.descripcion = request.POST.get('descripcion', '')
 
         if 'foto1' in request.FILES:
             habitacion.foto1 = request.FILES['foto1']

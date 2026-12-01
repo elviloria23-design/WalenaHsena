@@ -58,10 +58,10 @@ html {
 
 /* Línea decorativa dorada/naranja */
 .linea-decorativa {
-    width: 200px;
+    width: 200px !important;
     height: 4px;
     background-color: #f2c14e !important;
-    border-radius: 2px;
+    border-radius: 50px;
 }
 
 /* Tarjeta contenedora */
